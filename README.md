@@ -63,6 +63,3 @@ Consulte os logs do fabricante quando a ferramenta OEM gerar um relatorio separa
 
 O Lenovo System Update possui variacoes de parametros conforme a versao. O script chama `tvsu.exe /CM`, mas nao presume que isso instale silenciosamente todos os drivers em qualquer ambiente. Valide a configuracao e a documentacao da versao instalada antes de distribuir.
 
-## Licenca
-
-Escolha e adicione uma licenca antes de publicar se desejar permitir reutilizacao, modificacao ou redistribuicao. Este repositorio nao declara uma licenca por padrao.
